@@ -1,14 +1,5 @@
 Welcome to the Orihsay wiki!
-This project is aimed at making a game engine that's superior than unreal and unity3d.
-
-
-
-
-
-
-
-
-
+This project is aimed at making an open source game engine that's superior than unity3d.
 
 no, it's not.
-it's for getting myself reaquainted with c++.
+it's for getting myself reacquainted with c++.
